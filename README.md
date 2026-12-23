@@ -1,1 +1,1 @@
-# Sistema de Gestão de uma Oficina de Electrónica
+# Sistema de Gestão de uma Oficina de Electrónica.
