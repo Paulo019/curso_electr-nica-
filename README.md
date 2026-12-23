@@ -20,13 +20,18 @@ Consultar o histórico de reparações de cada equipamento.
 CURSO: Engenharia Electrónica
 
 Ângelo Dias -241030023
+
 Ester Jorge -241030003
+
 Domingos Inocêncio - 241030039
+
 Umbelina Kasuma - 241030004
 
 
 Python 3 – Linguagem de programação.
+
 PyCharm – como ambiente de desenvolvimento.
+
 GitHub – Armazenamento e partilha do código-fonte.
 
 
